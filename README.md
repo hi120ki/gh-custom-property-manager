@@ -91,6 +91,10 @@ make plan    # Preview changes
 make apply   # Apply changes
 ```
 
+## Documentation
+
+- [GitHub Custom Property Based Security Controls](https://hi120ki.github.io/docs/github-security/custom-property-security-controls/) — Guide to combining GitHub Custom Properties with repository rulesets for automated organization-wide security governance.
+
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
